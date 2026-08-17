@@ -1,11 +1,11 @@
 # Omar Najjar - Web Developer Portfolio
 
-A modern portfolio website built with Next.js 15, React 19, TypeScript, and Tailwind CSS.
+A modern portfolio website built with Next.js 16, React 19, TypeScript, and Tailwind CSS.
 
 ## Tech Stack
 
-- **Next.js 15.4.5** - React framework
-- **React 19.1.0** - UI library
+- **Next.js 16.3.1** - React framework
+- **React 19.2.8** - UI library
 - **TypeScript 5** - Type safety
 - **Tailwind CSS 4** - CSS framework
 - **Lucide React** - Icons
