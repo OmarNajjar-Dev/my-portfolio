@@ -10,7 +10,7 @@ export const siteMetadata = {
   author: "Omar Najjar",
   twitterHandle: "@omar_najjar",
   image:
-    "https://my-portfolio-lovat-delta-90.vercel.app/public/images/profile.png",
+    "https://my-portfolio-lovat-delta-90.vercel.app/public/images/Omar_Najjar_Professional_Headshot.png",
   keywords: [
     "web developer",
     "frontend developer",
@@ -81,7 +81,7 @@ export function generateMetadata(overrides: Partial<Metadata> = {}): Metadata {
 export function createPageMetadata(
   title?: string,
   description?: string,
-  image?: string
+  image?: string,
 ): Metadata {
   return generateMetadata({
     title: title ? `${title} | ${siteMetadata.author}` : siteMetadata.title,
