@@ -12,7 +12,7 @@ export interface SkillsSectionData {
 export const skillsData: SkillsSectionData = {
   title: "Skills",
   description:
-    "I have strong skills in HTML5, CSS3, and JavaScript, with hands-on experience in React, Next.js, and Tailwind CSS for building modern, responsive web applications. I also have working knowledge of TypeScript, PHP, and Python, along with version control using Git and GitHub, and I develop primarily using VS Code.",
+    "I build modern, responsive, and bilingual (AR/EN) web applications using React, Next.js, TypeScript, Tailwind CSS, and shadcn/ui, backed by strong HTML5, CSS3, and JavaScript fundamentals and Feature-Sliced Design (FSD). I also have hands-on experience integrating REST and Odoo APIs, working knowledge of PHP, MySQL, Python, Java, C, and Data Structures & Algorithms, and use Git, GitHub, and Vercel in my daily workflow.",
   skills: [
     { name: "HTML5", src: "/icons/html-logo.svg" },
     { name: "CSS3", src: "/icons/css-logo.svg" },

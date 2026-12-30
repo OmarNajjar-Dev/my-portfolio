@@ -15,7 +15,8 @@ export default function HeroSection() {
   return (
     <section
       id="hero"
-      className="flex flex-col-reverse md:flex-row items-center gap-6 md:gap-8 lg:gap-12 py-4 md:py-6 lg:py-8">
+      className="flex flex-col-reverse md:flex-row items-center gap-6 md:gap-8 lg:gap-12 py-4 md:py-6 lg:py-8"
+    >
       {/* text column with fade-in-left animation */}
       <AnimateOnScroll direction="left">
         <div className="space-y-2">
@@ -33,7 +34,7 @@ export default function HeroSection() {
           </h1>
 
           {/* description */}
-          <p className="text-sm text-gray-800 leading-relaxed mb-5">
+          <p className="text-sm md:text-[17px] text-gray-800 leading-relaxed mb-5">
             {heroData.description}
           </p>
 
