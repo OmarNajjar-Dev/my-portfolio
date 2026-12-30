@@ -3,6 +3,8 @@ import { projectsData } from "./data";
 import AnimateOnScroll from "@/components/ui/AnimateOnScroll";
 
 export default function ProjectsSection() {
+  const orderedProjects = [...projectsData.projects].reverse();
+
   return (
     <section
       id="projects"
@@ -22,7 +24,7 @@ export default function ProjectsSection() {
       </header>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6 auto-rows-fr">
-        {projectsData.projects.map((project, index) => (
+        {orderedProjects.map((project, index) => (
           <AnimateOnScroll key={project.id} direction="up" delay={index * 150}>
             <ProjectCard project={project} index={index} />
           </AnimateOnScroll>

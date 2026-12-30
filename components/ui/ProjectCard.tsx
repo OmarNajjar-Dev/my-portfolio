@@ -9,7 +9,7 @@ interface ProjectCardProps {
 export default function ProjectCard({ project, index }: ProjectCardProps) {
   return (
     <article
-      className="group bg-white rounded-lg shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden flex flex-col focus-within:outline focus-within:outline-blue-500"
+      className="group h-full bg-white rounded-lg shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1 overflow-hidden flex flex-col focus-within:outline focus-within:outline-blue-500"
       style={{ animationDelay: `${index * 150}ms` }}
     >
       {/* Project Image */}
@@ -56,16 +56,18 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
 
         {/* Project Links */}
         <div className="flex gap-3 mt-auto pt-2 border-t border-gray-100">
-          <a
-            href={project.codeUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex items-center gap-2 text-sm text-gray-600 hover:text-blue-600 transition-colors duration-300 font-medium"
-            aria-label={`View source code for ${project.title}`}
-          >
-            <Github className="w-4 h-4" />
-            <span>Code</span>
-          </a>
+          {project.codeUrl && (
+            <a
+              href={project.codeUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 text-sm text-gray-600 hover:text-blue-600 transition-colors duration-300 font-medium"
+              aria-label={`View source code for ${project.title}`}
+            >
+              <Github className="w-4 h-4" />
+              <span>Code</span>
+            </a>
+          )}
           <a
             href={project.liveUrl}
             target="_blank"

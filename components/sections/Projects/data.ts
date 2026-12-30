@@ -74,6 +74,17 @@ export const projectsData: ProjectsSectionData = {
       liveUrl: "https://shop-kkre3g8yf-omarnajjar-devs-projects.vercel.app/",
       featured: true,
     },
+    {
+      id: "grocery-hub",
+      title: "Grocery Hub",
+      description:
+        "A full-scale bilingual (AR/EN) e-commerce platform built from scratch during my 6-month internship at DAS360, where I led both frontend development and UI/UX design. Architected using Feature-Sliced Design (FSD) and integrated with real Odoo backend APIs, featuring a dynamic cart system, slide-out sheets, and localized routing with Next.js (App Router), Tailwind CSS, and shadcn/ui.",
+      image: "/images/projects/grocery-hub.webp",
+      technologies: ["Next.js", "Tailwind", "shadcn/ui", "Odoo API", "FSD"],
+      codeUrl: "",
+      liveUrl: "https://omar-groceryhub.vercel.app",
+      featured: true,
+    },
   ],
 } as const;
 

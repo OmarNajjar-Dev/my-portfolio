@@ -28,7 +28,7 @@ function SkillsSection() {
       {/* Skills Grid */}
       <ul
         aria-label="List of my skills"
-        className="skills-list grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4 md:gap-6"
+        className="skills-list grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-7 gap-4 md:gap-6"
       >
         {skillsData.skills.map((skill, index) => (
           <AnimateOnScroll key={skill.name} direction="up" delay={index * 100}>

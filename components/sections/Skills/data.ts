@@ -24,6 +24,8 @@ export const skillsData: SkillsSectionData = {
     { name: "PHP", src: "/icons/php-logo.svg" },
     { name: "MySQL", src: "/icons/mysql-logo.svg" },
     { name: "Python", src: "/icons/python-logo.svg" },
+    { name: "Java", src: "/icons/java-logo.svg" },
+    { name: "C", src: "/icons/c-logo.svg" },
     { name: "Git", src: "/icons/git-logo.svg" },
     { name: "GitHub", src: "/icons/github-logo.svg" },
   ],
