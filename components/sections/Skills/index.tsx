@@ -19,7 +19,7 @@ function SkillsSection() {
             {skillsData.title}
           </h2>
 
-          <p className="text-sm md:text-base text-gray-800 text-center leading-relaxed max-w-5xl mx-auto">
+          <p className="text-sm md:text-[15px] text-gray-800 text-center leading-relaxed max-w-5xl mx-auto">
             {skillsData.description}
           </p>
         </header>

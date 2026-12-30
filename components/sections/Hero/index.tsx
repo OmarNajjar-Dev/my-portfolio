@@ -34,7 +34,7 @@ export default function HeroSection() {
           </h1>
 
           {/* description */}
-          <p className="text-sm md:text-[17px] text-gray-800 leading-relaxed mb-5">
+          <p className="text-sm md:text-base text-gray-800 leading-relaxed mb-5">
             {heroData.description}
           </p>
 
